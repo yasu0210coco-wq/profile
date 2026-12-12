@@ -3,49 +3,55 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Night Atlas. — Yasu</title>
+  <meta name="description" content="実写風の2D素材を3層に重ね、雪山をひと続きのカメラ移動で見せるブラウザ短編。">
   <link rel="stylesheet" href="../projects.css"><link rel="stylesheet" href="short-film.css">
 </head>
 <body class="atlas">
-<header><a href="../../index.html#night-atlas">Yasu / 作品一覧</a><small>SHORT FILM + INTERACTION</small></header>
+<header><a href="../../index.html#night-atlas">Yasu / 作品一覧</a><small>NIGHT ATLAS ／ 2D CINEMA</small></header>
 <main class="night-main">
   <div class="night-intro">
-    <small>YASU ／ 映像とインタラクションの自主制作</small>
+    <small>YASU ／ 映像表現の自主制作</small>
     <h1>Night <i>Atlas.</i></h1>
-    <p class="night-title">光を持ち帰る。</p>
-    <p>雪を踏んで進む旅人が、風の中でふと振り返る。ランタンを掲げても、物語はまだ終わらない。最後の場面から、あなたの手で光を呼べます。</p>
+    <p class="night-title">夜明けを、手のひらに。</p>
+    <p>雪山の夜。旅人の手に灯るランタンを、ひと続きのカメラの動きで追う、約7秒の短編です。</p>
   </div>
-  <section aria-label="短編とインタラクション">
-    <div class="night-screen" id="night-screen">
-      <video id="night-film" controls playsinline preload="metadata" poster="lantern-scene.webp" aria-label="Night Atlasの10秒3D短編。雪を踏んで歩く旅人が振り返り、ランタンを上げます。台詞はありません。">
-        <source src="night-atlas-ridge-cut.mp4" type="video/mp4">
-        <p><a href="night-atlas-ridge-cut.mp4">短編ファイルを開く</a></p>
-      </video>
-      <div class="night-continuation" id="night-continuation" hidden>
-        <img src="lantern-scene.webp" width="960" height="480" alt="雪山でランタンを掲げる旅人。空から青い光が差す。">
-        <canvas id="night-light" aria-hidden="true"></canvas>
-        <span class="scene-index" aria-hidden="true">02 / THE LANTERN</span>
+  <section class="night-piece" aria-label="Night Atlasの短編と体験">
+    <div class="night-screen" id="night-screen" role="img" aria-label="青い雪山を背に、旅人がランタンを持って立つ">
+      <div class="depth depth-back" aria-hidden="true"><img src="atlas-valley.webp" width="1600" height="800" alt="" fetchpriority="high"></div>
+      <div class="depth depth-middle" aria-hidden="true"><img src="atlas-valley.webp" width="1600" height="800" alt=""></div>
+      <div class="depth depth-front" aria-hidden="true">
+        <span class="ground-contact"></span>
+        <img src="atlas-traveler.webp" class="traveler" width="732" height="1098" alt="" fetchpriority="high">
       </div>
+      <div class="tone-warm" aria-hidden="true"></div><div class="tone-cold" aria-hidden="true"></div>
+      <div class="film-grain" aria-hidden="true"></div>
+      <svg class="night-trails" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true">
+        <path id="trace-ridge" d="M 40 70 C 216 59 420 73 624 168"></path>
+        <path id="trace-nebula" d="M 969 28 C 886 16 753 30 624 168"></path>
+        <path id="trace-shore" d="M 966 206 C 879 312 806 62 735 112 S 677 186 624 168"></path>
+      </svg>
+      <span id="night-orb" aria-hidden="true"></span>
+      <span class="shot-index" id="shot-index" aria-hidden="true">01 / BLUE HOUR</span>
+      <span class="scene-index" id="scene-index" aria-hidden="true">02 / THE LANTERN</span>
     </div>
     <div class="night-actions">
-      <button type="button" id="begin-scene" class="night-primary" aria-controls="night-continuation night-controls" aria-expanded="false">光を呼ぶ体験へ</button>
-      <small id="night-cue">約10秒 ／ 足音・風・ランタンの音</small>
+      <button type="button" id="play-camera" class="night-primary">短編を再生</button>
+      <button type="button" id="begin-scene" class="night-link" aria-controls="night-controls" aria-expanded="false">光を呼ぶ体験へ</button>
+      <small id="night-cue" role="status">約7秒 ／ 音声なし</small>
     </div>
     <div id="night-controls" hidden>
-      <div class="scene-copy"><small>CHAPTER 02</small>
-        <h2>ランタンに、光を呼ぶ。</h2>
-        <p>空のどこから光を迎えるか、ひとつ選んでください。</p>
-      </div>
+      <div class="scene-copy"><small>CHAPTER 02</small><h2>ランタンに、光を呼ぶ。</h2>
+        <p>空のどこから光を迎えるか、ひとつ選んでください。</p></div>
       <div class="choices" aria-label="光の通り道">
         <button class="choice" type="button" data-trail="ridge" aria-pressed="false">稜線の灯</button>
         <button class="choice" type="button" data-trail="nebula" aria-pressed="false">星雲の弧</button>
         <button class="choice" type="button" data-trail="shore" aria-pressed="false">極光の波</button>
       </div>
       <p id="reading" role="status" aria-atomic="true">まだランタンは静かです。</p>
-      <button type="button" id="back-to-film" class="night-link">短編に戻る</button>
     </div>
   </section>
 </main>
-<footer>自主制作 ／ 3Dアニメーション・Canvas 2D <a href="../../index.html?service=design#contact">この表現で相談する</a></footer>
+<footer><span>自主制作 ／ 実写風の生成素材・2Dパララックス</span><a href="../../index.html?service=design#contact">この表現で相談する</a></footer>
 <script defer src="atlas.js"></script>
 </body>
 </html>

@@ -1,28 +1,45 @@
 [hidden]{display:none!important}
-.atlas{color:#e9edf4;background:radial-gradient(ellipse at 70% 5%,#1d2d40 0,#0e1724 46%,#0a121e 84%)}
-.atlas header,.atlas footer{color:#c3cedc;border-color:#767d9044}
-.atlas header small{font-size:.67rem;letter-spacing:.13em;text-align:right}
-.atlas button:focus-visible,.atlas a:focus-visible{outline:3px solid #a9daff;outline-offset:4px}
-.night-main{width:min(100%,1320px);margin:auto;padding:clamp(38px,7vw,90px) clamp(16px,6vw,86px) clamp(56px,8vw,110px)}
-.night-intro small,.scene-copy small{color:#aacde6;letter-spacing:.19em}
-.night-intro h1{font-size:clamp(49px,10vw,128px);margin:17px 0 .12em}
-.night-intro h1 i{color:#b6cee5;font-weight:normal}
-.night-intro p{max-width:40em;color:#c6d0de;margin:.45em 0 1em}
-.night-intro .night-title{color:#f1e7d0;font-size:clamp(18px,3.4vw,29px);letter-spacing:.12em}
-.night-screen{position:relative;isolation:isolate;aspect-ratio:2/1;background:#101c2a;margin:25px 0 0;border:1px solid #47607c;overflow:hidden}
-.night-screen video,.night-continuation{width:100%;height:100%;display:block}
-.night-screen video{object-fit:contain}
-.night-continuation{position:relative}
-.night-continuation img,.night-continuation canvas{display:block;width:100%;height:100%;position:absolute;inset:0}
-.night-continuation img{object-fit:fill}
-.scene-index{position:absolute;z-index:2;left:clamp(7px,2vw,20px);bottom:clamp(7px,2vw,20px);padding:3px 8px;border:1px solid #9bbacf80;background:#101b2bdb;color:#e1ecfa;font:600 clamp(9px,1.1vw,12px)/1.55 ui-monospace,monospace;letter-spacing:.14em}
-.night-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:16px}
-.night-actions small{color:#c1cbd7;letter-spacing:.03em}
-.night-primary{background:#dce8f3;color:#142538}
+.atlas{color:#ecedf2;background:radial-gradient(ellipse at 73% 4%,#1c2736 0,#111a27 48%,#0b121c 83%)}
+.atlas header,.atlas footer{color:#bcc9d8;border-color:#76809345}
+.atlas header small{font-size:.68rem;text-align:right}
+.atlas button:focus-visible,.atlas a:focus-visible{outline:3px solid #b2dcfa;outline-offset:4px}
+.night-main{width:min(100%,1320px);margin:auto;padding:clamp(37px,6vw,80px) clamp(16px,6vw,86px) clamp(54px,8vw,106px)}
+.night-intro small,.scene-copy small{color:#a7c6de;letter-spacing:.17em}
+.night-intro h1{font-size:clamp(51px,10vw,128px);margin:14px 0 .15em}
+.night-intro h1 i{color:#bbcde0;font-weight:normal}
+.night-intro p{max-width:43em;color:#c1cedd;margin:.44em 0 1em}
+.night-intro .night-title{color:#f0ddbe;font-size:clamp(18px,3vw,28px);letter-spacing:.12em}
+.night-screen{position:relative;isolation:isolate;aspect-ratio:2/1;background:#0b1625;margin:25px 0 0;overflow:hidden;contain:layout paint style}
+.night-screen::before,.night-screen::after{content:"";position:absolute;left:0;right:0;height:7.25%;background:#08090b;z-index:9;pointer-events:none}
+.night-screen::before{top:0}.night-screen::after{bottom:0}
+.depth,.tone-warm,.tone-cold,.film-grain,.night-trails{position:absolute;inset:0;pointer-events:none}
+.depth{transform-origin:50% 50%}
+.depth-back{z-index:0;transform:translate(2.2%,1%) scale(1.12)}
+.depth-middle{z-index:1;transform:translate(4.5%,2.8%) scale(1.18);-webkit-mask-image:linear-gradient(transparent 57%,#000 91%);mask-image:linear-gradient(transparent 57%,#000 91%)}
+.depth-front{z-index:2;transform:translate(8.5%,4.2%) scale(1.27)}
+.depth-back img,.depth-middle img{display:block;width:100%;height:100%;object-fit:cover}
+.depth-back img{filter:blur(2px) brightness(.90) saturate(.79)}
+.depth-middle img{filter:brightness(.88) saturate(.79)}
+.traveler{display:block;position:absolute;left:57.5%;width:24.5%;height:auto;bottom:7.3%;filter:saturate(.81) brightness(.97);user-select:none}
+.ground-contact{position:absolute;left:61%;width:18%;height:5.8%;bottom:7.45%;border-radius:50%;background:radial-gradient(ellipse,#07121caa,transparent 70%);filter:blur(4px)}
+.tone-warm{z-index:3;background:radial-gradient(ellipse at 66% 51%,#65472834,transparent 42%),linear-gradient(90deg,#06102036,transparent 48%)}
+.tone-cold{z-index:4;background:linear-gradient(133deg,#0818334f,#09182c22 58%,#08112044);opacity:1}
+.film-grain{z-index:5;opacity:.105;mix-blend-mode:soft-light;background-size:150px 150px;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.82' numOctaves='3' seed='27' stitchTiles='stitch' type='fractalNoise'/%3E%3C/filter%3E%3Cpath fill='%237f7f7f' filter='url(%23n)' d='M0 0h160v160H0z'/%3E%3C/svg%3E")}
+.night-trails{width:100%;height:100%;z-index:6;overflow:hidden}
+.night-trails path{fill:none;stroke-width:1.6;stroke-linecap:round;opacity:0;filter:drop-shadow(0 0 5px #8db3d6)}
+#trace-ridge{stroke:#b4d8ef}#trace-nebula{stroke:#d5bbee}#trace-shore{stroke:#a6dfcf}
+#night-orb{display:block;position:absolute;left:0;top:0;z-index:7;width:clamp(28px,7vw,88px);aspect-ratio:1;opacity:0;pointer-events:none;border-radius:50%;background:radial-gradient(circle,#fffce3fa 0,#e1d9a7a0 12%,#aadcea53 36%,transparent 70%)}
+.shot-index,.scene-index{position:absolute;z-index:8;left:clamp(8px,2vw,22px);bottom:10%;color:#e0e4eb;background:#0e1723a6;border:1px solid #8298ac60;padding:3px 8px;pointer-events:none;font:600 clamp(8px,1.1vw,12px)/1.5 ui-monospace,monospace;letter-spacing:.13em}
+.scene-index{opacity:0}
+.is-moving .depth,.is-moving .tone-warm,.is-moving .tone-cold{will-change:transform,opacity}
+@media(prefers-reduced-motion:no-preference){.shot-index,.scene-index{transition:opacity .48s ease-in-out}}
+.night-actions{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:16px}
+.night-actions small{color:#bac9d8;letter-spacing:.03em}
+.night-primary{background:#e6edf3;color:#17293a}
 .night-primary,.atlas .choice,.night-link{min-height:44px}
-#night-controls{border-top:1px solid #657d963f;margin-top:24px;padding-top:24px}
-.scene-copy h2{margin:.35em 0 .45em}
-#reading{color:#dbeafa;min-height:3.4em;margin:14px 0}
 .night-link{background:none;border-color:#7188a3}
-@media(max-width:540px){.atlas footer{display:grid;justify-content:start}.atlas .choice{padding-inline:13px}}
-@media(prefers-reduced-motion:no-preference){.night-continuation:not([hidden]){animation:continue-scene .45s ease-out}@keyframes continue-scene{from{opacity:.62}to{opacity:1}}}
+#night-controls{border-top:1px solid #657d963f;margin-top:24px;padding-top:24px}
+.scene-copy h2{margin:.3em 0 .45em}
+#reading{color:#dbeafa;min-height:2.8em;margin:14px 0}
+@media(max-width:540px){.atlas footer{display:grid;justify-content:start}.atlas .choice,.night-actions button{padding-inline:12px}.depth-back img{filter:blur(1px) brightness(.90) saturate(.79)}}
+@media(prefers-reduced-motion:reduce){.depth{transform:none}.tone-cold{opacity:.22}}
