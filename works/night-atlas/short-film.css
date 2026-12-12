@@ -1,5 +1,28 @@
-.shortFilm {padding:clamp(28px,5vw,78px) 6vw;background:linear-gradient(155deg,#111f30,#080e18);color:#edf3fb}
-.shortFilm>div,.shortFilm video {width:100%;max-width:1120px;margin-inline:auto}
-.shortFilm h1 {font-style:italic;font-size:clamp(58px,8vw,116px);margin:.17em 0}
-.shortFilm video {display:block;aspect-ratio:2/1;background:#101c2e;margin-top:24px}
-.stage h2 {font-size:clamp(40px,6vw,78px);margin:12px 0}
+[hidden]{display:none!important}
+.atlas{color:#e9edf4;background:radial-gradient(ellipse at 70% 5%,#1d2d40 0,#0e1724 46%,#0a121e 84%)}
+.atlas header,.atlas footer{color:#c3cedc;border-color:#767d9044}
+.atlas header small{font-size:.67rem;letter-spacing:.13em;text-align:right}
+.atlas button:focus-visible,.atlas a:focus-visible{outline:3px solid #a9daff;outline-offset:4px}
+.night-main{width:min(100%,1320px);margin:auto;padding:clamp(38px,7vw,90px) clamp(16px,6vw,86px) clamp(56px,8vw,110px)}
+.night-intro small,.scene-copy small{color:#aacde6;letter-spacing:.19em}
+.night-intro h1{font-size:clamp(49px,10vw,128px);margin:17px 0 .12em}
+.night-intro h1 i{color:#b6cee5;font-weight:normal}
+.night-intro p{max-width:40em;color:#c6d0de;margin:.45em 0 1em}
+.night-intro .night-title{color:#f1e7d0;font-size:clamp(18px,3.4vw,29px);letter-spacing:.12em}
+.night-screen{position:relative;isolation:isolate;aspect-ratio:2/1;background:#101c2a;margin:25px 0 0;border:1px solid #47607c;overflow:hidden}
+.night-screen video,.night-continuation{width:100%;height:100%;display:block}
+.night-screen video{object-fit:contain}
+.night-continuation{position:relative}
+.night-continuation img,.night-continuation canvas{display:block;width:100%;height:100%;position:absolute;inset:0}
+.night-continuation img{object-fit:fill}
+.scene-index{position:absolute;z-index:2;left:clamp(7px,2vw,20px);bottom:clamp(7px,2vw,20px);padding:3px 8px;border:1px solid #9bbacf80;background:#101b2bdb;color:#e1ecfa;font:600 clamp(9px,1.1vw,12px)/1.55 ui-monospace,monospace;letter-spacing:.14em}
+.night-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:16px}
+.night-actions small{color:#c1cbd7;letter-spacing:.03em}
+.night-primary{background:#dce8f3;color:#142538}
+.night-primary,.atlas .choice,.night-link{min-height:44px}
+#night-controls{border-top:1px solid #657d963f;margin-top:24px;padding-top:24px}
+.scene-copy h2{margin:.35em 0 .45em}
+#reading{color:#dbeafa;min-height:3.4em;margin:14px 0}
+.night-link{background:none;border-color:#7188a3}
+@media(max-width:540px){.atlas footer{display:grid;justify-content:start}.atlas .choice{padding-inline:13px}}
+@media(prefers-reduced-motion:no-preference){.night-continuation:not([hidden]){animation:continue-scene .45s ease-out}@keyframes continue-scene{from{opacity:.62}to{opacity:1}}}
