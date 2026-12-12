@@ -161,3 +161,18 @@
 .live-social-cover figcaption{text-align:center}
 @media(max-width:720px){.live-social-case .live-social-cover{width:min(100%,15rem)}}
 .live-social-case h3 span{white-space:nowrap}
+
+/* Contact hours and two ways to reach Yasu */
+.contact-hours{max-width:27rem;margin:24px 0 18px;padding:15px 18px;border:1px solid #575440;border-radius:10px;background:#222217}
+.contact-hours h3{font-size:1rem;margin:0 0 10px;color:#f6f2df}
+.contact-hours h3 span{font-size:.85em;font-weight:400;color:#ded8c2}
+.contact-hours dl{margin:0}
+.contact-hours dl div{display:grid;grid-template-columns:minmax(6em,1fr) auto;gap:8px 16px;padding:8px 0;border-top:1px solid #575440}
+.contact-hours dd{margin:0;color:#f6f2df;font-variant-numeric:tabular-nums;white-space:nowrap}
+.contact-options{max-width:31rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:24px}
+.contact-options .primary{display:grid;place-content:center;min-height:48px;padding:8px 10px;text-align:center;font-size:clamp(.86rem,2.7vw,1rem);line-height:1.4}
+.contact-options .contact-form-link{background:transparent;color:#eee9d7}
+.hero-hours-link{display:inline-flex;align-items:center;min-height:44px;margin-top:2px;text-decoration:underline;text-underline-offset:.25em;font-size:.9rem}
+.contact-options a:focus-visible,.hero-hours-link:focus-visible,#contact-form:focus-visible{outline:2px solid #e9bc69;outline-offset:4px}
+@media(max-width:359px){.contact-options{grid-template-columns:1fr}}
+.contact-options .primary span{word-break:keep-all}
