@@ -97,3 +97,60 @@
   .service-end{gap:16px}
   .hero button{position:static;justify-self:end;margin:0 6vw 14px}
 }
+
+/* Editorial portfolio refresh: practical work first, experiments kept in a separate collection. */
+.hero{min-height:clamp(570px,76svh,735px)}
+.heroText{width:min(65%,860px);padding-block:68px}
+.hero h1{font:700 clamp(38px,4.55vw,67px)/1.18 system-ui,sans-serif;letter-spacing:-.055em;margin:22px 0}
+.hero-summary{max-width:38em;color:#f0ecd9;font-size:clamp(.96rem,1.35vw,1.2rem);line-height:1.85}
+.hero-verb{white-space:nowrap}
+.mobile-break{display:none}
+.heroText>small{color:#e9bc69}
+.section-intro{max-width:50em;margin-bottom:clamp(24px,4vw,52px)}
+.section-intro h2{margin-bottom:12px}
+.section-intro>p{margin:0;color:#55594a}
+.featured{padding-top:clamp(47px,6vw,88px)}
+.case-card{min-width:0;border:1px solid #c9cabb;background:#faf8ef}
+.case-card h3,.study-card h3{font:normal clamp(24px,3vw,44px)/1.2 Georgia,serif;letter-spacing:-.035em}
+.carousel-case{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,60px);padding:clamp(14px,3vw,42px)}
+.carousel-proof{margin:0;min-width:0}
+.carousel-proof img{display:block;width:100%;height:auto}
+.carousel-proof figcaption{margin-top:8px;font-size:.82rem;color:#525545}
+.case-copy{min-width:0}
+.case-copy h3{margin:8px 0 12px}
+.editorial-notes{padding:0;list-style:none}
+.editorial-notes li{padding:9px 0;border-top:1px solid #d8d9c9}
+.editorial-notes strong{margin-right:.35em}
+.case-actions{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.text-link{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.25em}
+.case-duo,.study-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:clamp(17px,3vw,42px)}
+.case-duo .case-card{padding:clamp(16px,2.6vw,34px);margin:0}
+.case-duo .work-detail-img img,.threads-card .threads-visual{aspect-ratio:1.95;min-height:0;width:100%}
+.case-duo .work-detail-img img{object-fit:cover}
+.threads-card .threads-visual{padding:clamp(18px,3vw,42px);gap:10px;margin-bottom:20px}
+.threads-card .threads-visual-title{font-size:clamp(33px,4.2vw,61px)}
+.threads-card .threads-visual-title br{display:none}
+.threads-card .threads-body h3,.case-duo .leadCase h3{font:normal clamp(30px,3.6vw,53px)/1.1 Georgia;margin:10px 0}
+.study-card{min-width:0;padding:clamp(15px,2.4vw,32px);border-top:1px solid #b7b9a6;background:#efede1}
+.study-card>small{display:block;margin-top:16px}
+.study-card h3{margin:6px 0}
+.study-card .campaign-film,.study-cover img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover}
+.study-card .campaign-film{object-fit:contain}
+.creative-studies{border-top:1px solid #c7c6b9}
+.case-card a:focus-visible,.study-card a:focus-visible{outline:2px solid #6b6e4e;outline-offset:4px}
+@media(max-width:900px){.heroText{width:72%}.desktop-break{display:none}}
+@media(max-width:720px){
+  .hero{min-height:0;background:radial-gradient(ellipse at 92% 18%,#554826 0,#2f3021 35%,#161811 76%)}
+  .heroText{width:100%;padding:52px 6vw 16px}
+  .hero h1{font-size:clamp(35px,9.5vw,60px);margin:14px 0}
+  .hero-summary{max-width:26em;margin:12px 0 20px}
+  .hero #flower{opacity:.28}
+  .hero-links{gap:8px 14px}
+  .hero .primary{padding-inline:13px}
+  .hero button{margin-bottom:10px}
+  .carousel-case,.case-duo,.study-pair{grid-template-columns:minmax(0,1fr)}
+  .case-card h3{overflow-wrap:anywhere}
+  .carousel-case{gap:15px}
+  .case-actions{gap:4px 13px}
+}
+@media(max-width:420px){.mobile-break{display:block}}

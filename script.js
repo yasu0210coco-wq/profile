@@ -145,9 +145,14 @@ const reveal = new IntersectionObserver(entries => {
 });
 document.querySelectorAll('.work-detail-card, .duo article, section > h2').forEach(el => reveal.observe(el));
 
-const services = {design:'デザイン・Web制作',motion:'広告動画',app:'アプリ開発'};
+const services = {design:'デザイン・Web制作',motion:'広告動画',app:'アプリ開発',
+    sns:'SNS運用（監査・投稿制作・運用代行）'};
 const requestedService = services[new URLSearchParams(location.search).get('service')];
-if (requestedService) document.querySelector('#service').value = requestedService;
+const serviceSelect = document.querySelector('#service');
+if (requestedService) serviceSelect.value = requestedService;
+document.querySelectorAll('[data-service="sns"]').forEach(link => {
+    link.addEventListener('click', () => { serviceSelect.value = services.sns; });
+});
 
 const rail = document.querySelector('.rail');
 const sequence = rail.querySelector('.sequence');
