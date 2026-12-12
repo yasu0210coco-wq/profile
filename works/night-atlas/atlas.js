@@ -9,7 +9,7 @@ const canvas = document.getElementById("night-light");
 const ctx = canvas.getContext("2d");
 const choices = [...document.querySelectorAll("[data-trail]")];
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
-const dest = [.574, .365]; // Lantern center in the final frame, canvas and image share an aspect ratio.
+const dest = [0.5427, 0.3813]; // Lantern center in the final frame, canvas and image share an aspect ratio.
 const trails = {
     ridge: { color: "150, 221, 255", start: [.012,.045], c1:[.22,.03],c2:[.49,.12],wave:.018,cycles:1.2,
         name: "稜線から流れてきた青白い光が、ランタンの中に宿った。" },
