@@ -154,3 +154,10 @@
   .case-actions{gap:4px 13px}
 }
 @media(max-width:420px){.mobile-break{display:block}}
+
+/* Published Instagram case */
+.live-social-case .live-social-cover{width:min(100%,20rem);justify-self:center}
+.live-social-cover img{border-radius:8px}
+.live-social-cover figcaption{text-align:center}
+@media(max-width:720px){.live-social-case .live-social-cover{width:min(100%,15rem)}}
+.live-social-case h3 span{white-space:nowrap}
