@@ -150,8 +150,11 @@ const services = {design:'デザイン・Web制作',motion:'広告動画',app:'�
 const requestedService = services[new URLSearchParams(location.search).get('service')];
 const serviceSelect = document.querySelector('#service');
 if (requestedService) serviceSelect.value = requestedService;
-document.querySelectorAll('[data-service="sns"]').forEach(link => {
-    link.addEventListener('click', () => { serviceSelect.value = services.sns; });
+document.querySelectorAll('[data-service]').forEach(link => {
+    link.addEventListener('click', () => {
+        const selected = services[link.dataset.service];
+        if (selected) serviceSelect.value = selected;
+    });
 });
 
 const rail = document.querySelector('.rail');
