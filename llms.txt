@@ -1,0 +1,12 @@
+# Yasu ポートフォリオ
+
+> 建設業19年×AI活用。HP/LP制作とThreads・Instagram運用支援の自主制作ポートフォリオです。
+
+## Pages
+
+- [トップ](https://profile-beryl-eta.vercel.app/): サービス内容・自主制作の紹介
+- [商品紹介画像ツール ListingPic](https://listingpic.pages.dev/): 自主制作ツール
+
+## Contact
+
+- [クラウドワークス公開プロフィール](https://crowdworks.jp/public/employees/5361273)
