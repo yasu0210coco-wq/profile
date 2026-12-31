@@ -350,3 +350,47 @@
   .dx-flagship,.dx-small-grid{grid-template-columns:minmax(0,1fr)}
   .dx-flagship{padding:20px;gap:20px}
 }
+
+
+/* Design notebook: the top section only; remaining portfolio styles stay intact. */
+.hero.web-focus.design-notebook{
+  background:linear-gradient(115deg,#f8f4e9 0%,#f5f1e6 56%,#e7ebdf 100%);
+  color:#263a2b;border-bottom:1px solid #d0d2c0;min-height:clamp(490px,66svh,700px)
+}
+.design-notebook .notebook-drawing{
+  position:absolute;z-index:-1;right:3.5vw;top:50%;transform:translateY(-50%);
+  width:min(31vw,440px);height:auto;opacity:.72;pointer-events:none
+}
+.hero.web-focus.design-notebook .heroText{
+  width:min(78%,1140px);padding:clamp(52px,6vw,88px) 7vw;
+}
+.design-notebook .heroText>small{color:#53684e;letter-spacing:.16em}
+.hero.web-focus.design-notebook h1{
+  font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP","Noto Serif JP",serif;
+  font-size:clamp(43px,5.5vw,83px);font-weight:700;line-height:1.2;letter-spacing:-.045em;
+  color:#263a2b;margin:18px 0 16px
+}
+.hero.web-focus.design-notebook h1 span{color:#4c664b}
+.hero.web-focus.design-notebook .hero-summary{color:#38483a;max-width:31em;margin:16px 0 22px}
+.design-notebook .hero-menu a{background:#faf8ee;border-color:#9da991;color:#304534}
+.design-notebook .hero-menu a span{color:#53684e}
+.design-notebook .hero-menu a:hover,.design-notebook .hero-menu a:focus-visible{background:#e0e6d5;outline-color:#526c50}
+.design-notebook .hero-links .primary{background:#304734;color:#fffef5;border-color:#304734}
+.design-notebook .hero-links .primary:hover,.design-notebook .hero-links .primary:focus-visible{background:#1f3927;outline:2px solid #526c50;outline-offset:3px}
+.design-notebook .hero-service-link{color:#304734}
+.design-notebook .hero-availability{color:#4c5949}
+@media(max-width:1000px){
+  .design-notebook .notebook-drawing{right:2vw;width:29vw;opacity:.40}
+  .hero.web-focus.design-notebook .heroText{width:83%}
+}
+@media(max-width:760px){
+  .hero.web-focus.design-notebook{min-height:0}
+  .hero.web-focus.design-notebook .heroText{width:100%;padding:44px 6vw 32px}
+  .hero.web-focus.design-notebook h1{font-size:clamp(38px,10.2vw,63px);margin:14px 0 12px;line-height:1.18}
+  .hero.web-focus.design-notebook .hero-summary{margin:12px 0 18px}
+  .design-notebook .notebook-drawing{top:10px;right:-6vw;transform:none;width:47vw;opacity:.17}
+}
+@media(max-width:360px){
+  .hero.web-focus.design-notebook .heroText{padding:36px 6vw 30px}
+  .hero.web-focus.design-notebook h1{font-size:36px}
+}
