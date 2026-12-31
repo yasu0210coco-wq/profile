@@ -394,3 +394,45 @@
   .hero.web-focus.design-notebook .heroText{padding:36px 6vw 30px}
   .hero.web-focus.design-notebook h1{font-size:36px}
 }
+
+/* Photo-first social studies: scoped to the SNS gallery and tool comparison. */
+.social-work-gallery{background:#f4f1e7}
+.social-case-grid{display:grid;gap:clamp(24px,4vw,48px)}
+.social-case-card{min-width:0;--case-accent:#a13b30;--case-paper:#fffcf5;padding:clamp(16px,3vw,35px);border:1px solid #d1cabe;background:var(--case-paper);border-radius:18px;box-shadow:0 10px 32px #2b28250a}
+.social-beauty{--case-accent:#875268;--case-paper:#f9f2f1}
+.social-recruit{--case-accent:#253d52;--case-paper:#eff3f3}
+.social-case-head{display:flex;justify-content:space-between;align-items:start;gap:12px;margin-bottom:22px}
+.social-case-head small{color:var(--case-accent);letter-spacing:.13em}
+.social-case-head h3{font-family:system-ui,sans-serif;font-weight:700;font-size:clamp(19px,2.3vw,32px);line-height:1.4;margin:7px 0 0;letter-spacing:-.035em}
+.sample-badge{border:1px solid currentColor;padding:4px 11px;border-radius:99px;font-size:.72rem;white-space:nowrap;color:var(--case-accent);align-self:start}
+.social-case-slides{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.35vw,20px);padding-bottom:10px}
+.social-slide{display:block;min-width:0;color:#55574e}
+.social-slide img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border:1px solid #0002;border-radius:6px;box-shadow:0 3px 10px #0001;transition:transform .2s}
+.social-slide:hover img{transform:translateY(-3px)}
+.social-slide span{display:block;font:600 .7rem/1.6 ui-monospace,monospace;letter-spacing:.12em;margin:6px 0 0}
+.social-scroll-note{font-size:.75rem;color:#6a6b60;margin:0 0 20px}
+.social-case-info{border-top:1px solid #0002;padding-top:18px;display:grid;grid-template-columns:1fr 1.35fr 1.1fr;gap:clamp(12px,2vw,30px)}
+.social-case-info b{display:block;color:var(--case-accent);font-size:.83rem}
+.social-case-info p{margin:5px 0 0;font-size:.91rem;line-height:1.65}
+.social-case-end{margin-top:18px;text-align:right}
+.social-case-end a{display:inline-flex;min-height:44px;align-items:center;font-size:.85rem;font-weight:700;color:var(--case-accent);text-decoration:underline;text-underline-offset:4px}
+.social-case-disclaimer{font-size:.82rem;color:#616354;margin:20px 0 0}
+.social-real{margin-top:48px;padding-top:30px;border-top:1px solid #c8c6b8}
+.social-real-title small{color:#53684a}.social-real-title h3{margin:6px 0 4px;font-size:clamp(21px,2.2vw,30px)}
+.social-real-title p{margin:0 0 18px;color:#55594a;font-size:.9rem}
+#past-sns .live-social-case{margin:0}
+.carousel-lab .compare-visual{display:flex;gap:12px;align-items:center;margin:14px 0 16px;padding:12px;border:1px solid #ffffff18;border-radius:8px;background:#171a22}
+.carousel-lab .compare-visual img{display:block;width:clamp(100px,15vw,170px);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:3px;flex:none}
+.carousel-lab .compare-visual span{font-size:.9rem;line-height:1.7;font-weight:600;overflow-wrap:anywhere}
+@media(max-width:720px){
+  .social-case-head{flex-wrap:wrap;gap:7px;margin-bottom:14px}
+  .social-case-slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px}
+  .social-slide{flex:0 0 90%;scroll-snap-align:start}
+  .social-case-info{grid-template-columns:1fr}
+  .social-case-end{text-align:left}
+  .social-case-head h3{font-size:clamp(18px,5vw,23px)}
+}
+.carousel-lab .compare-custom-visual{display:block}
+.carousel-lab .compare-triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.carousel-lab .compare-triptych img{width:100%;max-width:none;height:auto}
+.carousel-lab .compare-custom-visual span{display:block;margin-top:8px}

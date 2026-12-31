@@ -1,13 +1,41 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Carousel Studio（カルーセルメーカー）｜Yasu</title><link rel="stylesheet" href="studio.css"></head>
-<body><header><a href="../../index.html#labs">Yasu / ポートフォリオ</a><a href="#edit">編集する</a></header>
-<main><h1>Carousel <i>Studio.</i></h1><p>Instagramカルーセルメーカー（無料）</p><div class="sample-picker"><label for="sample-topic">試してみたいサンプル</label><div class="sample-picker-row"><select id="sample-topic"><option value="kitchen">買う前に測る「3か所」</option><option value="tidy">疲れた夜の「5分片づけ」</option><option value="photos">スマホの写真を整理する「3つのコツ」</option></select><button type="button" id="load-sample">サンプルを読み込む</button></div><p id="sample-status" role="status">テーマを選ぶと、表紙・本文・まとめを入れ替えられます。</p></div>
-<section class="proof"><div class="row"><h2>投稿プレビュー</h2><span id="count"></span></div><div id="strip" tabindex="0" aria-label="全スライドの横スクロールプレビュー"></div><p class="hint">横にスクロールして全ページを確認できます。</p></section>
-<section id="edit"><h2>投稿を編集</h2><div class="design"><label>配色テーマ<select id="theme"><option value="sage">セージ / 明るいグリーン</option><option value="berry">ベリー / 落ち着いたワイン</option><option value="blue" selected>ブルー / 白とコバルト</option></select></label><label>文字サイズ<select id="size"><option value="1.15">大</option><option value="1" selected>中</option><option value=".85">小</option></select></label></div>
-<fieldset><legend>表紙</legend><label>テーマ（表紙タイトル）<input id="title" maxlength="80" value="買う前に測る「3か所」"></label><label>サブタイトル<input id="sub" maxlength="120" value="狭いキッチンの収納で失敗しないために"></label></fieldset>
-<div id="pages"></div><button id="add" type="button">＋ 本文スライドを追加</button>
-<fieldset><legend>最終ページ</legend><label>まとめの本文<textarea id="closing" maxlength="280">測ってから買うと、無駄な買い物が減ります。</textarea></label><p>「まとめ」の見出しと「あとで見返せるように保存してね」を自動で入れます。</p></fieldset></section>
-<section class="export"><h2>画像を書き出す</h2><p>1080 × 1350 px ／ ページ順のPNGをZIPにまとめます。</p><button id="save" type="button">全ページをPNGで保存（ZIP）</button><p id="status" role="status"></p></section>
-<footer><p>このツールは、入力した文章を決まった型に整えます。読者やテーマ選び、構成、文章から任せたいときは、1本からご相談いただけます。</p><a href="../../index.html?service=sns#contact">企画から相談する</a></footer></main>
+<body>
+<header class="top"><a class="brand" href="../../index.html#labs">Yasu <span>/</span> Portfolio</a><span class="tool-tag">FREE TOOL</span><a class="back-link" href="../../index.html#labs">作品一覧に戻る ↗</a></header>
+<main>
+  <div class="hero"><div><p class="eyebrow">CONTENT DESIGN / 01</p><h1>Carousel <i>Studio.</i></h1><p class="lead">伝えたいことを、ひとつの投稿に。<br>写真と文章を組み合わせて、Instagram用のカルーセルを作成できます。</p></div><aside class="hero-note"><span class="dot"></span> 自主制作の無料ツール<br><small>登録不要 · 4:5 · PNG書き出し</small></aside></div>
+  <section class="sample-picker" aria-labelledby="sample-title">
+    <div class="row"><div><p class="eyebrow">01 / TEMPLATE</p><h2 id="sample-title">テーマを選ぶ</h2></div><p class="step-note">まずはサンプルから</p></div>
+    <div class="sample-cards" id="sample-cards">
+      <button class="sample-card" type="button" data-sample="cafe" aria-pressed="false"><img src="photos/cafe-1.webp" alt="" width="105" height="90"><span><small>FOOD &amp; CAFE</small><strong>カフェの週末案内</strong><em>新規来店・保存</em></span></button>
+      <button class="sample-card" type="button" data-sample="beauty" aria-pressed="false"><img src="photos/beauty-1.webp" alt="" width="105" height="90"><span><small>BEAUTY</small><strong>美容室の初回来店</strong><em>不安解消・予約</em></span></button>
+      <button class="sample-card" type="button" data-sample="recruit" aria-pressed="false"><img src="photos/recruit-1.webp" alt="" width="105" height="90"><span><small>RECRUITMENT</small><strong>建設会社の採用広報</strong><em>仕事理解・相談</em></span></button>
+    </div>
+    <div class="sample-picker-row">
+      <label for="sample-topic">テーマ一覧<select id="sample-topic"><option value="cafe">カフェの週末案内</option><option value="beauty">美容室の初回来店</option><option value="recruit">建設会社の採用広報</option><option value="kitchen">買う前に測る「3か所」</option><option value="tidy">疲れた夜の「5分片づけ」</option><option value="photos">スマホの写真を整理する「3つのコツ」</option></select></label>
+      <button type="button" id="load-sample" class="primary">読み込む</button>
+    </div>
+    <p id="sample-status" role="status" class="hint">サンプルの文章と写真を入れ替えられます。</p>
+    <p class="disclosure">※ 写真はAI生成、店名・会社名・文言は架空の自主制作サンプルです。実店舗・実際の採用情報ではありません。ご自身の写真を追加した場合、画像は端末内だけで扱います。</p>
+  </section>
+  <section class="proof" aria-labelledby="proof-title">
+    <div class="row"><div><p class="eyebrow">02 / PREVIEW</p><h2 id="proof-title">投稿プレビュー</h2></div><span id="count" class="pill"></span></div>
+    <div id="strip" tabindex="0" aria-label="全スライドの横スクロールプレビュー"></div><p class="hint">← 横にスワイプ・スクロールして全ページを確認できます →</p>
+  </section>
+  <section id="edit" aria-labelledby="edit-title">
+    <div class="row"><div><p class="eyebrow">03 / CUSTOMIZE</p><h2 id="edit-title">自分の投稿に編集</h2></div><span class="pill">4:5 / 1080 × 1350</span></div>
+    <div class="design">
+      <label>配色テーマ<select id="theme"><option value="sage">セージ / 深緑・クリーム</option><option value="berry">ベリー / くすみローズ</option><option value="blue">ブルー / 白・ネイビー</option></select></label>
+      <label>レイアウト<select id="layout"><option value="photo">写真 + 余白</option><option value="full">全面写真 + 文字</option><option value="type">文字中心（写真なし）</option></select></label>
+      <label>文字サイズ<select id="size"><option value="1.15">大</option><option value="1" selected>中</option><option value=".85">小</option></select></label>
+      <div class="swatches" aria-label="選択中の配色"><i></i><i></i><i></i><i></i></div>
+    </div>
+    <fieldset><legend>01 / 表紙</legend><label>テーマ（表紙タイトル）<textarea id="title" rows="2" maxlength="80"></textarea></label><label>サブタイトル<input id="sub" maxlength="120"></label><div id="cover-photo"></div></fieldset>
+    <div id="pages"></div><button id="add" type="button">＋ 本文スライドを追加</button>
+    <fieldset><legend>最終ページ</legend><label>まとめの本文<textarea id="closing" maxlength="280"></textarea></label><label>最後に伝える一言<input id="cta" maxlength="80" value="あとで見返せるように保存してね"></label><div id="closing-photo"></div></fieldset>
+  </section>
+  <section class="export" aria-labelledby="export-title"><div><p class="eyebrow">04 / EXPORT</p><h2 id="export-title">画像を書き出す</h2><p>1080 × 1350 px / ページ順のPNGをZIPにまとめます。</p><p id="status" role="status"></p></div><button id="save" class="primary" type="button">全ページをPNGで保存（ZIP） ↓</button></section>
+  <footer><p class="eyebrow">NEED A LITTLE MORE?</p><h2>企画から一緒に考えます。</h2><p>このツールは、用意した文章や画像を選択した形式に整えるものです。誰に届けるか、投稿の構成、文章、写真の使い方から相談したいときは、1本からお手伝いできます。</p><a class="primary" href="../../index.html?service=sns#contact">企画から相談する ↗</a></footer>
+</main>
 <script defer src="vendor/jszip.min.js"></script><script defer src="editor.js"></script></body></html>
